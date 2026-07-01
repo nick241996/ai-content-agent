@@ -1,0 +1,90 @@
+# Content strategy config. All defaults here can be overridden at CLI time.
+
+# What we're optimizing for.
+# One of: follower_growth | authority_building | lead_gen
+goal: follower_growth
+
+# ISO country codes — used for geo-relevance weighting.
+target_audience_geo: [US]
+
+# Mix of trending vs evergreen content across a 7-day calendar (must sum to 1.0).
+content_mix:
+  trend: 0.4
+  evergreen: 0.6
+
+# Content pillars — free-form tags used by the planner to keep variety.
+content_pillars:
+  - tool_demos
+  - wow_moments
+  - news_hottakes
+  - tutorials
+  - listicles
+  - reactions
+
+# IG handles of AI creators to benchmark (Phase 5 uses this).
+competitors: []
+
+# Reels per day. Planner spreads this across the calendar.
+posting_cadence: 2
+
+# ─── Trend research knobs ─────────────────────────────────────────────────────
+research:
+  # How far back to look at each source (hours).
+  lookback_hours: 24
+
+  # Minimum upvotes / points before a signal is even considered.
+  min_reddit_upvotes: 25
+  min_hn_points: 30
+
+  # Subreddits to poll. Order doesn't matter.
+  subreddits:
+    - artificial
+    - singularity
+    - ChatGPT
+    - StableDiffusion
+    - aivideo
+    - OpenAI
+    - LocalLLaMA
+
+  # Cache adapter responses this many hours to avoid re-hitting APIs mid-day.
+  cache_hours: 6
+
+# ─── Scoring engine weights (must sum to 1.0) ─────────────────────────────────
+# Phase 2 uses these; kept here so Phase 1 config is complete.
+scoring:
+  weights:
+    velocity: 0.20
+    novelty: 0.12
+    visualability: 0.13
+    emotion: 0.12
+    shareability: 0.12
+    saveability: 0.12
+    scroll_stop: 0.19
+
+  # Time-decay half-life in hours per signal type.
+  half_life_hours:
+    news: 12
+    tool_launch: 72
+    evergreen: 720
+
+# ─── LLM cascade (Phase 2) ────────────────────────────────────────────────────
+llm:
+  haiku_model: claude-haiku-4-5-20251001
+  sonnet_model: claude-sonnet-4-6
+  # Cap tokens per run so a bug can't run up a bill.
+  max_tokens_per_run: 200000
+  providers:
+    deepseek:
+      base_url: https://api.deepseek.com
+      cheap_model: deepseek-chat
+      reasoning_model: deepseek-reasoner
+    anthropic:
+      cheap_model: claude-haiku-4-5-20251001
+      reasoning_model: claude-sonnet-4-6
+  routing:
+    dedup: deepseek/cheap
+    sentiment: deepseek/cheap
+    first_pass_filter: deepseek/cheap
+    scoring: deepseek/reasoning
+    ideation: deepseek/cheap            # cheap tier: better JSON reliability + creative quality is fine here
+    brand_safety: deepseek/cheap        # cheap tier: pass/flag classification, no reasoning tokens

@@ -1,0 +1,218 @@
+[
+  {
+    "trend_source": "From brain waves to words: a new path to communication without surgery - https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/?_fb_noscript=1",
+    "reel_score": 0.8,
+    "sub_scores": {
+      "scroll_stop": 0.95,
+      "shareability": 0.8,
+      "saveability": 0.6
+    },
+    "hook_variants": [
+      {
+        "text": "What if I told you AI can read your thoughts without surgery?",
+        "label": "A"
+      },
+      {
+        "text": "Wait — brain-to-text without cutting your head open?",
+        "label": "B"
+      },
+      {
+        "text": "Stop. Meta just made telepathy real.",
+        "label": "C"
+      }
+    ],
+    "predicted_winner": "A - provocative question stops scroll and sets up reveal",
+    "format": "AI-visual",
+    "script_beats": [
+      "Beat 1: Hook: What if I told you AI can read your thoughts without surgery?",
+      "Beat 2: Show visual: brain wave to text demo.",
+      "Beat 3: Explain: Meta's Brain2Qwerty translates brain signals to text.",
+      "Beat 4: Highlight significance: 'Non-invasive, no surgery needed.'",
+      "Beat 5: CTA: 'Save this for the future of communication. Send to a friend who needs this.'"
+    ],
+    "on_screen_text": [
+      "What if I told you AI can read your thoughts without surgery?",
+      "Meta's Brain2Qwerty",
+      "Brain signals → text",
+      "No brain implant needed",
+      "Save for later"
+    ],
+    "caption": "Meta just demoed brain-to-text without surgery. This is incredible. Save this reel to stay ahead and share with someone who would want this.",
+    "hashtags": [
+      "#AI",
+      "#BrainAI",
+      "#Meta",
+      "#BCI",
+      "#FutureTech",
+      "#Communication",
+      "#Innovation",
+      "#TechBreakthrough",
+      "#AIethics"
+    ],
+    "audio_direction": "awe-inspiring sci-fi ambient, voiceover with wonder",
+    "cta": "Save and share",
+    "why_it_performs": "Awe and curiosity about mind-reading tech; high visual impact, emotional response, and shareability due to novelty.",
+    "brand_safety": "flag: safety check failed - review manually"
+  },
+  {
+    "trend_source": "Godot will no longer accept AI-authored code contributions - https://www.pcgamer.com/gaming-industry/open-source-game-engine-godot-will-no-longer-accept-ai-authored-code-contributions-we-cant-trust-heavy-users-of-ai-to-understand-their-code-enough-to-fix-it/",
+    "reel_score": 0.75,
+    "sub_scores": {
+      "scroll_stop": 0.9,
+      "shareability": 0.8,
+      "saveability": 0.5
+    },
+    "hook_variants": [
+      {
+        "text": "Nobody is talking about what Godot just did.",
+        "label": "A"
+      },
+      {
+        "text": "Stop. You can't use AI code in Godot anymore.",
+        "label": "B"
+      },
+      {
+        "text": "Hot take: Godot banning AI code is genius.",
+        "label": "C"
+      }
+    ],
+    "predicted_winner": "A - curiosity gap forces viewers to watch for the reveal",
+    "format": "talking-head",
+    "script_beats": [
+      "Beat 1: Hook - Nobody is talking about what Godot just did.",
+      "Beat 2: Show text: 'Godot engine bans AI-generated code contributions.'",
+      "Beat 3: Explain why: 'They say AI users can't guarantee code quality.'",
+      "Beat 4: Give opinion: 'This is a bold move that divides the community.'",
+      "Beat 5: CTA: 'What do you think? Comment.'"
+    ],
+    "on_screen_text": [
+      "Nobody is talking about what Godot just did.",
+      "Godot bans AI code contributions",
+      "They say: 'We can't trust heavy AI users'",
+      "Is this right or wrong? Let me know."
+    ],
+    "caption": "Godot just made a controversial decision on AI code. Is this the future? Save this to remember the debate and comment your take.",
+    "hashtags": [
+      "#AI",
+      "#Godot",
+      "#GameDev",
+      "#OpenSource",
+      "#AIcode",
+      "#Gaming",
+      "#TechNews",
+      "#DevCommunity"
+    ],
+    "audio_direction": "serious, contemplative background music, clear voiceover",
+    "cta": "Comment your take",
+    "why_it_performs": "Taps into the ongoing debate about AI in creative and technical fields, provoking strong opinions and high engagement.",
+    "brand_safety": "pass"
+  },
+  {
+    "trend_source": "Godot will no longer accept AI-authored code contributions - https://www.pcgamer.com/gaming-industry/open-source-game-engine-godot-will-no-longer-accept-ai-authored-code-contributions-we-cant-trust-heavy-users-of-ai-to-understand-their-code-enough-to-fix-it/",
+    "reel_score": 0.7,
+    "sub_scores": {
+      "scroll_stop": 0.85,
+      "shareability": 0.7,
+      "saveability": 0.5
+    },
+    "hook_variants": [
+      {
+        "text": "Myth: AI improves code quality. Reality: Godot just proved otherwise.",
+        "label": "A"
+      },
+      {
+        "text": "Everyone is wrong about Godot banning AI code.",
+        "label": "B"
+      },
+      {
+        "text": "Hot take: Trusting AI code is a liability.",
+        "label": "C"
+      }
+    ],
+    "predicted_winner": "A - myth vs reality framework is high contrast and easy to understand",
+    "format": "reaction",
+    "script_beats": [
+      "Beat 1: Hook: Myth: AI makes better code. Reality: Godot says otherwise.",
+      "Beat 2: Show Godot's statement.",
+      "Beat 3: Explain: 'They can't guarantee AI users understand the code they submit.'",
+      "Beat 4: Give perspective: 'This challenges the assumption that AI always helps.'",
+      "Beat 5: CTA: 'Do you agree? Vote in the poll.'"
+    ],
+    "on_screen_text": [
+      "Myth: AI makes code better",
+      "Reality: Godot bans AI code",
+      "Reason: 'We can't trust heavy AI users to fix their code'",
+      "Does AI actually make us lazy? Comment below."
+    ],
+    "caption": "Godot called it: AI code isn't reliable enough. Is the AI hype overblown? Save this to remember and comment your stance.",
+    "hashtags": [
+      "#AI",
+      "#Godot",
+      "#GameDev",
+      "#Coding",
+      "#AIMyths",
+      "#Debate",
+      "#Tech",
+      "#Programming",
+      "#OpenSource"
+    ],
+    "audio_direction": "debate-style, slightly confrontational background beat, clear voice",
+    "cta": "Comment your stance",
+    "why_it_performs": "Stokes debate on AI reliability, triggers developers to share opinions, and polarizes audience.",
+    "brand_safety": "pass"
+  },
+  {
+    "trend_source": "How employment changes when firms adopt generative AI - https://ramp.com/data/ai-jobs-impact",
+    "reel_score": 0.6,
+    "sub_scores": {
+      "scroll_stop": 0.7,
+      "shareability": 0.6,
+      "saveability": 0.8
+    },
+    "hook_variants": [
+      {
+        "text": "By 2028, entry-level jobs without AI skills will not exist.",
+        "label": "A"
+      },
+      {
+        "text": "Myth: AI kills jobs. Reality: It changes the tasks you do.",
+        "label": "B"
+      },
+      {
+        "text": "47% of hiring tasks will be automated by 2027. Read that again.",
+        "label": "C"
+      }
+    ],
+    "predicted_winner": "C - specific number shocks and drives scroll",
+    "format": "listicle",
+    "script_beats": [
+      "Beat 1: Hook: 47% of hiring tasks will be automated by 2027. Read that again.",
+      "Beat 2: Show chart: Tasks automated.",
+      "Beat 3: Explain: Not job loss, but task transformation.",
+      "Beat 4: Give advice: 'Upskill now: learn to work with AI.'",
+      "Beat 5: CTA: 'Save this for your career. Follow for more AI insights.'"
+    ],
+    "on_screen_text": [
+      "47% of hiring tasks automated by 2027",
+      "AI doesn't replace you, tasks do",
+      "Jobs shift toward AI collaboration",
+      "Upskill: learn prompt engineering, data analysis",
+      "Save for later"
+    ],
+    "caption": "47% of hiring will be automated in 3 years. The takeaway: adapt now, not later. Save this career blueprint and comment your thoughts.",
+    "hashtags": [
+      "#AI",
+      "#FutureOfWork",
+      "#Jobs",
+      "#Automation",
+      "#CareerAdvice",
+      "#Data",
+      "#TechTrends",
+      "#AIimpact"
+    ],
+    "audio_direction": "informative, neutral voiceover with data visualization animation",
+    "cta": "Follow for more insights",
+    "why_it_performs": "Data-driven scarcity and urgency, drives saves for career reference, encourages comments on personal job security.",
+    "brand_safety": "flag: safety check failed - review manually"
+  }
+]

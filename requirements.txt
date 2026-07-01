@@ -1,0 +1,19 @@
+# Runtime
+anthropic==0.76.0
+praw==7.8.1
+httpx==0.28.1
+feedparser==6.0.11
+beautifulsoup4==4.15.0
+pytrends==4.9.2
+pydantic==2.12.5
+python-dotenv==1.2.2
+pyyaml==6.0.3
+typer==0.19.2
+rich==14.3.1
+apscheduler==3.11.0
+
+# Phase 2+
+sentence-transformers==5.1.0
+
+# Phase 4
+pyairtable==3.1.1

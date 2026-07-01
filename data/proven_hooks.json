@@ -1,0 +1,156 @@
+[
+  {
+    "id": "nobody-talking-about",
+    "template": "Nobody is talking about what {tool} just did.",
+    "category": "curiosity-gap",
+    "use_when": "A significant AI release or update is flying under the radar of mainstream coverage.",
+    "example_final": "Nobody is talking about what Anthropic just shipped in Claude."
+  },
+  {
+    "id": "everyone-wrong-about",
+    "template": "Everyone is wrong about {topic}.",
+    "category": "bold-claim",
+    "use_when": "Consensus opinion on an AI topic has a genuine flaw worth exposing.",
+    "example_final": "Everyone is wrong about GPT-5 replacing developers."
+  },
+  {
+    "id": "stop-scrolling",
+    "template": "Stop. {tool} can now {unexpected_thing}.",
+    "category": "pattern-interrupt",
+    "use_when": "A tool gained a capability the audience would not expect it to have.",
+    "example_final": "Stop. ChatGPT can now control your entire browser."
+  },
+  {
+    "id": "wait-what",
+    "template": "Wait — {surprising_finding}?",
+    "category": "pattern-interrupt",
+    "use_when": "A finding or demo is genuinely disorienting on first read.",
+    "example_final": "Wait — Sora just rendered a 60-second film from one sentence?"
+  },
+  {
+    "id": "n-ai-tools-that",
+    "template": "{big_number} AI tools that {promise}, ranked.",
+    "category": "list-intro",
+    "use_when": "Curating multiple tools around a single outcome the viewer wants.",
+    "example_final": "7 AI tools that replace your entire marketing team, ranked."
+  },
+  {
+    "id": "top-3-nobody-uses",
+    "template": "The top {big_number} AI tools nobody is using yet.",
+    "category": "list-intro",
+    "use_when": "Highlighting under-the-radar tools before they go mainstream.",
+    "example_final": "The top 5 AI tools nobody is using yet."
+  },
+  {
+    "id": "before-after-workflow",
+    "template": "My {task} workflow before {tool} vs. after.",
+    "category": "before-after",
+    "use_when": "A tool caused a measurable, visual shift in a workflow.",
+    "example_final": "My video editing workflow before Runway vs. after."
+  },
+  {
+    "id": "i-used-to-now-i",
+    "template": "I used to spend {big_number} hours on {task}. Now I spend 10 minutes.",
+    "category": "before-after",
+    "use_when": "A tool collapses a painful time investment into a trivial one.",
+    "example_final": "I used to spend 6 hours on thumbnail design. Now I spend 10 minutes."
+  },
+  {
+    "id": "hot-take",
+    "template": "Hot take: {topic} is going to kill {villain}.",
+    "category": "controversy",
+    "use_when": "A defensible provocative stance about disruption in the AI space.",
+    "example_final": "Hot take: agentic browsers are going to kill Google Search."
+  },
+  {
+    "id": "unpopular-opinion",
+    "template": "Unpopular opinion: {tool} is overrated.",
+    "category": "controversy",
+    "use_when": "Pushing back on hype around a currently-trending tool.",
+    "example_final": "Unpopular opinion: Perplexity is overrated."
+  },
+  {
+    "id": "why-does-nobody-know",
+    "template": "Why does nobody know {tool} can {unexpected_thing}?",
+    "category": "question",
+    "use_when": "A powerful hidden feature is buried in a well-known tool.",
+    "example_final": "Why does nobody know Claude can run full Python sandboxes?"
+  },
+  {
+    "id": "what-if-i-told-you",
+    "template": "What if I told you {surprising_finding}?",
+    "category": "question",
+    "use_when": "Setting up a counterintuitive reveal.",
+    "example_final": "What if I told you one AI just outperformed a full research team?"
+  },
+  {
+    "id": "myth-vs-reality",
+    "template": "Myth: {expected_thing}. Reality: {unexpected_thing}.",
+    "category": "myth-buster",
+    "use_when": "Correcting a widely-held misconception about AI capability or risk.",
+    "example_final": "Myth: AI can't do original research. Reality: it just published a peer-reviewed paper."
+  },
+  {
+    "id": "stop-believing",
+    "template": "Stop believing {expected_thing}. Here is what actually happens.",
+    "category": "myth-buster",
+    "use_when": "A popular assumption is demonstrably false.",
+    "example_final": "Stop believing prompt engineering is dead. Here is what actually happens."
+  },
+  {
+    "id": "tier-list-intro",
+    "template": "I ranked every {topic} from S-tier to F-tier.",
+    "category": "tier-list",
+    "use_when": "Enough contenders exist to justify a full tier ranking.",
+    "example_final": "I ranked every AI coding assistant from S-tier to F-tier."
+  },
+  {
+    "id": "tier-list-callout",
+    "template": "{tool} does not deserve S-tier and I can prove it.",
+    "category": "tier-list",
+    "use_when": "Challenging the conventional ranking of a popular tool.",
+    "example_final": "Cursor does not deserve S-tier and I can prove it."
+  },
+  {
+    "id": "the-secret",
+    "template": "The {topic} trick {villain} does not want you to know.",
+    "category": "secret-reveal",
+    "use_when": "There is a genuine insider technique most creators or companies hide.",
+    "example_final": "The prompting trick OpenAI does not want you to know."
+  },
+  {
+    "id": "how-they-really",
+    "template": "How top creators actually use {tool} — not what they show you.",
+    "category": "secret-reveal",
+    "use_when": "Public tutorials misrepresent how pros really operate a tool.",
+    "example_final": "How top creators actually use Midjourney — not what they show you."
+  },
+  {
+    "id": "stat-shock-percent",
+    "template": "{big_number}% of {topic} will be automated by {year}.",
+    "category": "stat-shock",
+    "use_when": "A credible statistic reframes the scale of AI's impact.",
+    "example_final": "80% of customer support will be automated by 2027."
+  },
+  {
+    "id": "stat-shock-number",
+    "template": "{tool} just hit {big_number} in {task}. Read that again.",
+    "category": "stat-shock",
+    "use_when": "A milestone number is genuinely staggering and worth pausing on.",
+    "example_final": "Claude just hit 1M token context in production. Read that again."
+  },
+  {
+    "id": "callout-you",
+    "template": "If you are still using {expected_thing} for {task}, we need to talk.",
+    "category": "callout",
+    "use_when": "The audience is clinging to an outdated tool or workflow.",
+    "example_final": "If you are still using ChatGPT free for research, we need to talk."
+  },
+  {
+    "id": "prediction-year",
+    "template": "By {year}, {topic} will not exist anymore.",
+    "category": "prediction",
+    "use_when": "A near-term structural shift is credibly on the horizon.",
+    "example_final": "By 2027, traditional SaaS dashboards will not exist anymore."
+  }
+]

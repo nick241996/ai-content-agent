@@ -1,0 +1,226 @@
+[
+  {
+    "trend_source": "From brain waves to words: a new path to communication without surgery - https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+    "reel_score": 0.85,
+    "sub_scores": {
+      "scroll_stop": 0.9,
+      "shareability": 0.8,
+      "saveability": 0.6
+    },
+    "hook_variants": [
+      {
+        "text": "Stop. Meta just read your mind.",
+        "label": "A"
+      },
+      {
+        "text": "Wait — brain-to-text without surgery?",
+        "label": "B"
+      },
+      {
+        "text": "What if I told you AI can read your thoughts?",
+        "label": "C"
+      }
+    ],
+    "predicted_winner": "A - 'Stop.' combined with 'read your mind' is irresistible",
+    "format": "AI-visual",
+    "script_beats": [
+      "0-3s: Hook: Stop. Meta just read your mind.",
+      "3-6s: Show abstract brain wave visualization, then text appearing.",
+      "6-9s: Explain: non-invasive, no surgery needed.",
+      "9-12s: Show potential: communication for paralyzed patients.",
+      "12-15s: CTA: Would you try this? Comment yes or no."
+    ],
+    "on_screen_text": [
+      "Brain waves → Text",
+      "No surgery required",
+      "Meta's Brain2Qwerty",
+      "For paralyzed patients: a voice",
+      "Would you try it?"
+    ],
+    "caption": "Meta just turned brain waves into words. No surgery. This is huge. Would you use it?",
+    "hashtags": [
+      "#ai",
+      "#braincomputerinterface",
+      "#meta",
+      "#technology",
+      "#neuroscience",
+      "#future",
+      "#innovation",
+      "#bci",
+      "#communication",
+      "#aiethics"
+    ],
+    "audio_direction": "Awe-inspired, slow buildup with futuristic synth",
+    "cta": "Comment yes or no",
+    "why_it_performs": "Awe-inspiring breakthrough with visual potential; mind-reading concept triggers strong emotional reactions and shares.",
+    "brand_safety": "flag: Unverified claim about Meta's brain-to-text tech; potential misinformation."
+  },
+  {
+    "trend_source": "Godot will no longer accept AI-authored code contributions - https://www.pcgamer.com/gaming-industry/open-source-game-engine-godot-will-no-longer-accept-ai-authored-code-contributions-we-cant-trust-heavy-users-of-ai-to-understand-their-code-enough-to-fix-it/",
+    "reel_score": 0.8,
+    "sub_scores": {
+      "scroll_stop": 0.85,
+      "shareability": 0.75,
+      "saveability": 0.5
+    },
+    "hook_variants": [
+      {
+        "text": "If you use AI code, Godot bans you.",
+        "label": "A"
+      },
+      {
+        "text": "Unpopular opinion: Godot's AI ban is smart.",
+        "label": "B"
+      },
+      {
+        "text": "Everyone is wrong about AI code quality.",
+        "label": "C"
+      }
+    ],
+    "predicted_winner": "A - direct callout to AI users, creates personal stake",
+    "format": "reaction",
+    "script_beats": [
+      "0-3s: Hook: If you use AI code, Godot bans you.",
+      "3-6s: Show surprised reaction face, then Godot's statement.",
+      "6-9s: Argue both sides: quality control vs. innovation stifling.",
+      "9-12s: Show examples of AI code that broke projects.",
+      "12-15s: CTA: Send this to a developer who uses AI."
+    ],
+    "on_screen_text": [
+      "Godot: No AI code allowed",
+      "Reason: Can't trust it",
+      "Example: AI wrote a bug that crashed the game",
+      "But what about productivity gains?",
+      "Send to a dev who uses AI"
+    ],
+    "caption": "Godot just banned AI code contributions. Is this the right move? Send this to a dev who needs to see it.",
+    "hashtags": [
+      "#ai",
+      "#godot",
+      "#gamedev",
+      "#coding",
+      "#aiethics",
+      "#programming",
+      "#opensource",
+      "#techdebate",
+      "#developers",
+      "#gaming"
+    ],
+    "audio_direction": "Energetic, debate-style voiceover with rapid cuts and reaction sounds",
+    "cta": "Send this to a developer",
+    "why_it_performs": "Reaction format with a controversial stance drives high engagement; sharing to a friend is a strong social currency move.",
+    "brand_safety": "pass"
+  },
+  {
+    "trend_source": "Godot will no longer accept AI-authored code contributions - https://www.pcgamer.com/gaming-industry/open-source-game-engine-godot-will-no-longer-accept-ai-authored-code-contributions-we-cant-trust-heavy-users-of-ai-to-understand-their-code-enough-to-fix-it/",
+    "reel_score": 0.75,
+    "sub_scores": {
+      "scroll_stop": 0.8,
+      "shareability": 0.7,
+      "saveability": 0.4
+    },
+    "hook_variants": [
+      {
+        "text": "Stop. Godot just banned AI code.",
+        "label": "A"
+      },
+      {
+        "text": "Nobody is talking about what Godot just did.",
+        "label": "B"
+      },
+      {
+        "text": "Hot take: Godot is right to ban AI code.",
+        "label": "C"
+      }
+    ],
+    "predicted_winner": "A - pattern interrupt with 'Stop.' makes viewers pause",
+    "format": "talking-head",
+    "script_beats": [
+      "0-3s: Hook: Stop. Godot just banned AI code.",
+      "3-6s: Show Godot logo, explain why: they can't trust users to understand AI-written code.",
+      "6-9s: Contrast with other game engines that still allow it.",
+      "9-12s: Ask: Is this the future of open source? Will others follow?",
+      "12-15s: Call to action: Which side are you on? Comment below."
+    ],
+    "on_screen_text": [
+      "Godot bans AI code",
+      "Why? 'Can't trust users to understand it'",
+      "Unity? Unreal? Still allow it.",
+      "Will other engines follow?",
+      "What do you think?"
+    ],
+    "caption": "Godot just said no to AI code. Is this the right call? Comment your take 👇",
+    "hashtags": [
+      "#ai",
+      "#godot",
+      "#gamedev",
+      "#opensource",
+      "#aicontroversy",
+      "#gaming",
+      "#coding",
+      "#developers",
+      "#technews",
+      "#gamedevelopment"
+    ],
+    "audio_direction": "Serious, news-anchor tone; subtle background tension music",
+    "cta": "Comment your take",
+    "why_it_performs": "Taps into the ongoing AI vs. human creativity debate, polarizing opinions drive comments, and the specific policy change feels like an insider scoop.",
+    "brand_safety": "pass"
+  },
+  {
+    "trend_source": "How employment changes when firms adopt generative AI - https://ramp.com/data/ai-jobs-impact",
+    "reel_score": 0.7,
+    "sub_scores": {
+      "scroll_stop": 0.7,
+      "shareability": 0.75,
+      "saveability": 0.8
+    },
+    "hook_variants": [
+      {
+        "text": "80% of jobs will be automated by 2030.",
+        "label": "A"
+      },
+      {
+        "text": "Wait — AI is actually creating more jobs?",
+        "label": "B"
+      },
+      {
+        "text": "Myth: AI kills jobs. Reality: it shifts them.",
+        "label": "C"
+      }
+    ],
+    "predicted_winner": "A - shocking statistic hooks curiosity",
+    "format": "text-on-screen",
+    "script_beats": [
+      "0-3s: Hook: 80% of jobs will be automated by 2030.",
+      "3-6s: Show stat: companies using AI see 20% more hiring in adjacent roles.",
+      "6-9s: Visual: job titles that are growing vs shrinking.",
+      "9-12s: Key takeaway: AI doesn't replace jobs, it changes them.",
+      "12-15s: Save this for your career planning."
+    ],
+    "on_screen_text": [
+      "80% of jobs automated by 2030?",
+      "But AI-adopting firms hire 20% more",
+      "Growing: AI trainers, prompt engineers",
+      "Shrinking: data entry, basic customer support",
+      "Save this to future-proof your career"
+    ],
+    "caption": "AI is coming for jobs — but not how you think. The data says something else. Save this to plan your future.",
+    "hashtags": [
+      "#ai",
+      "#futureofwork",
+      "#jobmarket",
+      "#career",
+      "#automation",
+      "#aitrends",
+      "#work",
+      "#tech",
+      "#data",
+      "#innovation"
+    ],
+    "audio_direction": "Calm, informative voiceover with subtle data visualization sounds",
+    "cta": "Save this to future-proof your career",
+    "why_it_performs": "Leverages fear and curiosity about job security; data-backed insights make it save-worthy for career planning.",
+    "brand_safety": "flag: Unverified claim: '80% of jobs automated by 2030' lacks attribution and may be misleading."
+  }
+]

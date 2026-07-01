@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+*.sqlite
+*.sqlite-journal
+*.db
+reports/*.md
+!reports/.gitkeep
+data/cache/
+.DS_Store
+Thumbs.db
