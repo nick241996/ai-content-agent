@@ -59,7 +59,31 @@ def all_sources(settings: Settings) -> list[Source]:
     from .hackernews import HackerNewsSource
     from .reddit import RedditSource
 
-    return [
+    sources: list[Source] = [
         RedditSource(settings),
         HackerNewsSource(settings),
     ]
+
+    # Phase 5 sources — local imports so a missing dep doesn't break the module.
+    try:
+        from .algorithm_pulse import AlgorithmPulseSource
+
+        sources.append(AlgorithmPulseSource(settings))
+    except Exception as e:  # noqa: BLE001
+        log.warning("algorithm_pulse source unavailable: %s", e)
+
+    try:
+        from .competitors import CompetitorSource
+
+        sources.append(CompetitorSource(settings))
+    except Exception as e:  # noqa: BLE001
+        log.warning("competitors source unavailable: %s", e)
+
+    try:
+        from .audio_trends import AudioTrendsSource
+
+        sources.append(AudioTrendsSource(settings))
+    except Exception as e:  # noqa: BLE001
+        log.warning("audio_trends source unavailable: %s", e)
+
+    return sources

@@ -17,3 +17,14 @@ sentence-transformers==5.1.0
 
 # Phase 4
 pyairtable==3.1.1
+
+# Phase A - Reel Generator (TTS)
+edge-tts==7.2.0
+mutagen==1.47.0
+faster-whisper==1.1.1
+
+# Phase B - Reel Generator (visuals fallback)
+pillow==11.0.0
+
+# Phase D - Object storage (S3-compatible: R2 / S3 / B2 / MinIO)
+boto3==1.35.99

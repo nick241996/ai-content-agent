@@ -117,3 +117,13 @@ Rules:
 - **Phase 4** Markdown report + Airtable push + `run-daily` orchestration
 - **Phase 5** competitor intelligence + algorithm pulse + saturation + audio
 - **Phase 6** planner + community mining + psychographics + retention loop + cron
+
+
+## Automated daily runs (GitHub Actions)
+
+1. Push this repo to GitHub.
+2. Add repo secrets at Settings → Secrets and variables → Actions:
+   - `DEEPSEEK_API_KEY` (required)
+   - `AIRTABLE_API_KEY`, `AIRTABLE_BASE_ID` (recommended)
+   - `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` (optional)
+3. The workflow runs at 1pm UTC daily and commits the day's brief back to `reports/`.

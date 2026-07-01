@@ -30,6 +30,7 @@ from .config import Settings, get_settings
 from .db import get_conn
 from .llm import Cascade, LLMError
 from .models import ScoredTrend, TrendSignal
+from .sources.saturation import estimate_saturation
 
 logger = logging.getLogger(__name__)
 
@@ -423,10 +424,22 @@ def score_trends(
         half_life = _pick_half_life(signal, half_life_cfg)
         decay = _time_decay(signal.age_hours, half_life)
 
-        # TODO(Phase 5): compute real hashtag saturation vs. average competitor use.
-        saturation_penalty = 1.0
+        # Phase 5: real hashtag saturation via Apify/Google/LLM lanes.
+        try:
+            saturation_penalty, sat_debug = estimate_saturation(
+                settings, signal.title, signal.keywords
+            )
+        except Exception as e:  # noqa: BLE001 — never let saturation kill scoring
+            logger.warning("saturation estimator failed for %r: %s", signal.title[:60], e)
+            saturation_penalty, sat_debug = 1.0, {"lane": "error", "error": str(e)}
         # TODO(Phase 5): weight by overlap with settings.target_audience_geo.
         geo_weight = 1.0
+
+        sub_scores["saturation"] = saturation_penalty
+        if rationale:
+            rationale = f"{rationale} | saturation: {sat_debug}"
+        else:
+            rationale = f"saturation: {sat_debug}"
 
         reel_score = max(
             0.0, min(1.0, weighted * decay * saturation_penalty * geo_weight)

@@ -14,3 +14,6 @@ reports/*.md
 data/cache/
 .DS_Store
 Thumbs.db
+output/
+reports/_last-run.log
+.github/workflows/*.yml

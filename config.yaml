@@ -88,3 +88,13 @@ llm:
     scoring: deepseek/reasoning
     ideation: deepseek/cheap            # cheap tier: better JSON reliability + creative quality is fine here
     brand_safety: deepseek/cheap        # cheap tier: pass/flag classification, no reasoning tokens
+
+# ─── Reel Generator (added Phase A) ──────────────────────────────────────────
+video:
+  music_mode: hybrid              # hybrid = no music, add trending audio in-app. auto = royalty-free overlay.
+  tts_provider: edge              # edge (free, default) | elevenlabs (paid, higher quality)
+  tts_voice: en-US-GuyNeural      # male mid-range, tech register
+  visual_lane: pexels             # pexels | screen_recording | ai_visual (stub)
+  resolution: "1080x1920"
+  fps: 30
+  max_runtime_sec: 35

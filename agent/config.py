@@ -84,6 +84,16 @@ class LLMCfg(BaseModel):
     routing: dict[str, str] = Field(default_factory=dict)
 
 
+class VideoCfg(BaseModel):
+    music_mode: str = "hybrid"
+    tts_provider: str = "edge"
+    tts_voice: str = "en-US-GuyNeural"
+    visual_lane: str = "pexels"
+    resolution: str = "1080x1920"
+    fps: int = 30
+    max_runtime_sec: int = 35
+
+
 class Settings(BaseModel):
     # Strategy
     goal: str = "follower_growth"
@@ -97,6 +107,7 @@ class Settings(BaseModel):
     research: ResearchCfg
     scoring: ScoringCfg
     llm: LLMCfg
+    video: VideoCfg = Field(default_factory=VideoCfg)
 
     # Secrets (never printed via __str__)
     anthropic_api_key: str | None = None
@@ -112,6 +123,16 @@ class Settings(BaseModel):
     apify_token: str | None = None
     ig_graph_token: str | None = None
     ig_account_id: str | None = None
+    pexels_api_key: str | None = None
+
+    # Object storage (S3-compatible: R2 / S3 / B2 / MinIO) — for IG public URL
+    storage_provider: str | None = None  # "r2" | "s3" | "b2" | "minio"
+    storage_endpoint: str | None = None
+    storage_region: str = "auto"
+    storage_access_key_id: str | None = None
+    storage_secret_access_key: str | None = None
+    storage_bucket: str | None = None
+    storage_public_base: str | None = None
 
     # Paths (derived, not user-facing)
     project_root: Path = PROJECT_ROOT
@@ -161,6 +182,15 @@ def get_settings() -> Settings:
         "apify_token": os.getenv("APIFY_TOKEN") or None,
         "ig_graph_token": os.getenv("IG_GRAPH_TOKEN") or None,
         "ig_account_id": os.getenv("IG_ACCOUNT_ID") or None,
+        "pexels_api_key": os.getenv("PEXELS_API_KEY") or None,
+        "storage_provider": os.getenv("STORAGE_PROVIDER") or None,
+        "storage_endpoint": os.getenv("STORAGE_ENDPOINT") or None,
+        "storage_region": os.getenv("STORAGE_REGION") or "auto",
+        "storage_access_key_id": os.getenv("STORAGE_ACCESS_KEY_ID") or None,
+        "storage_secret_access_key": os.getenv("STORAGE_SECRET_ACCESS_KEY")
+        or None,
+        "storage_bucket": os.getenv("STORAGE_BUCKET") or None,
+        "storage_public_base": os.getenv("STORAGE_PUBLIC_BASE") or None,
     }
 
     try:

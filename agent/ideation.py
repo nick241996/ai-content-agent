@@ -119,6 +119,61 @@ def _load_top_scored(
     return out
 
 
+def _load_algorithm_context(settings: Settings) -> str | None:
+    """Latest algorithm_pulse digest paragraph, or None if the table has none."""
+    try:
+        with get_conn(settings.db_path) as conn:
+            row = conn.execute(
+                """
+                SELECT title, meta FROM trends
+                WHERE source = 'algorithm_pulse'
+                ORDER BY captured_at DESC LIMIT 1
+                """
+            ).fetchone()
+    except Exception as e:  # noqa: BLE001
+        logger.warning("could not load algorithm_pulse context: %s", e)
+        return None
+    if not row:
+        return None
+    title = (row["title"] or "").strip()
+    return title or None
+
+
+def _load_overperforming_formats(settings: Settings) -> str | None:
+    """
+    Top-10 competitor signals by velocity, formatted as
+    `- caption + url + owner + likes/plays` bullets.
+    """
+    try:
+        with get_conn(settings.db_path) as conn:
+            rows = conn.execute(
+                """
+                SELECT title, url, meta, raw_score FROM trends
+                WHERE source = 'competitors'
+                ORDER BY velocity DESC LIMIT 10
+                """
+            ).fetchall()
+    except Exception as e:  # noqa: BLE001
+        logger.warning("could not load competitor formats: %s", e)
+        return None
+    if not rows:
+        return None
+    lines: list[str] = []
+    for r in rows:
+        try:
+            meta = json.loads(r["meta"] or "{}")
+        except (TypeError, json.JSONDecodeError):
+            meta = {}
+        caption = (r["title"] or "").strip()
+        url = (r["url"] or "").strip() or "(no url)"
+        owner = meta.get("owner") or "unknown"
+        likes = meta.get("likes")
+        plays = r["raw_score"] or 0
+        likes_plays = f"{likes if likes is not None else '?'} likes / {int(plays)} plays"
+        lines.append(f"- {caption} | {url} | @{owner} | {likes_plays}")
+    return "\n".join(lines) if lines else None
+
+
 def _load_proven_hooks(settings: Settings) -> list[dict[str, Any]] | dict[str, Any]:
     """
     Read data/proven_hooks.json. Returns whatever shape is on disk (list or dict)
@@ -451,6 +506,12 @@ def generate_ideas(
 
     # 3. Load proven hook templates.
     proven_hooks = _load_proven_hooks(settings)
+
+    # 3b. Load Phase 5 context blocks — only if caller didn't pass explicit values.
+    if algorithm_context is None:
+        algorithm_context = _load_algorithm_context(settings)
+    if overperforming_formats is None:
+        overperforming_formats = _load_overperforming_formats(settings)
 
     # 4. One-shot LLM call for ALL ideas at once.
     user_prompt = _build_user_prompt(
